@@ -23,7 +23,7 @@ Aplicación frontend desarrollada con React, TypeScript, Vite y Tailwind CSS par
 
 1. **Clonar el repositorio**
 ```bash
-git clone <url-del-repositorio>
+git clone [<url-del-repositorio>](https://github.com/JAbdiarai/front-end-pruebatecnica.git)
 cd prueba-tecnica-front-end
 ```
 
